@@ -1,0 +1,90 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Career Explorer • Daystrum Learning</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#eef3ef;color:#143449;font:18px/1.5 system-ui}header{background:#113447;color:white;padding:19px 5%;letter-spacing:2px;font-size:14px;font-weight:bold}main{max-width:810px;margin:4vh auto;padding:0 16px}section{background:white;padding:clamp(18px,4vw,40px);border-radius:20px;box-shadow:0 8px 32px #1637470b;margin-bottom:18px}h1,h2{line-height:1.14;letter-spacing:-.035em}h1{font-size:clamp(34px,6vw,56px);margin:16px 0}small,b,a{color:#076459}small{font-weight:bold;letter-spacing:1px}button,input{font:inherit;border:1px solid #adc6c1;background:white;color:inherit;padding:12px 16px;border-radius:12px;max-width:100%;margin:4px 0}button,summary{cursor:pointer;font-weight:600}button:hover,.on{background:#daf3e8;border-color:#067865}.go,.go:hover{background:#076459;color:white;border:none;padding:15px 24px}.choice{display:block;width:100%;text-align:left}.choice b{display:inline-block;width:35px}.row{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}progress{width:100%;accent-color:#087768}aside{background:#eff6f3;padding:15px;border-radius:10px;margin:16px 0}article,details{border-top:1px solid #cad9d7;padding:12px 0}footer{font-size:15px;margin-bottom:30px}summary{color:#076459}h3{margin:2px 0}button:focus-visible,summary:focus-visible{outline:3px solid #df8815}
+@page{size:letter;margin:.65in}
+@media print{body,section,aside{background:white;color:black;font:12pt/1.38 Arial}main,section,aside{margin:0;padding:0;box-shadow:none}header,footer,button,details,input,.screen,progress{display:none}article{break-inside:avoid;padding:7px 0}h1{font-size:23pt}h2{break-after:avoid}.paper{break-before:page}.paper:first-child{break-before:auto}.line{border-bottom:1px solid #aaa;padding:7px 0;display:flex;justify-content:space-between}.line span{white-space:pre}small,b{color:black}}
+</style>
+<header>✦ &nbsp; DAYSTRUM LEARNING</header><main id="app" tabindex="-1"></main>
+<script>
+function dlEvent(path){
+ if(location.hostname!=='daystrumlearning.github.io')return;
+ try{window.goatcounter?.count?.({path:path,title:path,event:true})}catch(e){}
+}
+if(location.hostname==='daystrumlearning.github.io'){
+ const tag=document.createElement('script');
+ tag.dataset.goatcounter='https://daystrum.goatcounter.com/count';
+ tag.src='https://gc.zgo.at/count.js';tag.async=true;document.head.appendChild(tag)
+}
+</script><script>
+const names=['Builder','Investigator','Creator','Helper','Leader','Organizer'], codes='RI ASEC'.replace(' ','')
+const groups=[
+'Repair a loose gate|Build a shelf|Plant a garden|Set up sound equipment|Paint a room|Use tools to shape metal|Replace a bike chain|Operate a small tractor|Lay floor tiles|Put up a fence',
+'Find out why a plant is dying|Compare water samples|Trace an error in a computer program|Study animal behaviour|Test which material lasts longest|Look for patterns in weather records|Work out why a motor stops|Compare two ways to save energy|Study how the body works|Check if evidence supports a claim',
+'Design a poster|Make up a song|Write a short story|Decorate a meeting space|Take photos that tell a story|Create a new recipe|Draw a comic|Edit a short film|Design a piece of clothing|Plan the look of a website',
+'Teach someone a new skill|Welcome a new team member|Listen to someone facing a hard choice|Help a person practise reading|Coach a youth team|Help a neighbour find support|Show a visitor around town|Care for an older adult|Help two people settle a disagreement|Support someone learning to live on their own',
+'Pitch an idea to a group|Lead a work crew|Negotiate a price|Run a small business|Get volunteers involved in a project|Sell a product you believe in|Speak on behalf of a team|Set goals for a department|Raise money for a local cause|Make a decision for a group',
+'Sort supplies by size|Keep track of bills|Arrange appointments|Check a shipment against a list|Update a customer file|Label storage bins|Create a weekly schedule|Check a form for mistakes|Count stock at a store|Keep records of equipment repairs',
+'Work outdoors most days|Work indoors most days|Have time to work alone|Work closely with a team|Move around for much of the day|Spend much of the day at a desk|Follow a steady routine|Handle different tasks each day|Travel overnight for work|Return home after each shift|Work with the public|Work mainly with tools or machines|Follow clear step-by-step directions|Choose how to get the work done|Learn on the job|Take a longer college or university program|Have predictable pay|Earn extra pay based on results|Move into supervision|Keep building skills in one role'
+].map(x=>x.split('|'))
+const jobs=`RI Heavy equipment mechanic,Millwright,Electrician,Aircraft mechanic,Power engineer
+RA Cabinetmaker,Landscape gardener,Welder,Jewellery maker,Scenic carpenter
+RS Personal support worker,Recreation attendant,Animal care attendant,Physiotherapy assistant,School bus driver
+RE Construction foreperson,Farm operator,Landscaping contractor,Automotive shop owner,Renovation contractor
+RC Warehouse worker,Truck driver,Forklift operator,Machine operator,Building caretaker
+IR Geologist,Environmental technician,Civil engineer,Survey technician,Water treatment operator
+IA Architect,Product designer,Data visualization designer,Game developer,Urban planner
+IS Pharmacist,Registered nurse,Dietitian,Occupational therapist,Speech-language pathologist
+IE Management consultant,Economist,Market researcher,Business analyst,Financial analyst
+IC Software developer,Lab technologist,Data analyst,Quality control inspector,Network technician
+AR Baker,Florist,Potter,Photographer,Tailor
+AI Graphic designer,Animator,Technical writer,Video editor,Sound designer
+AS Art instructor,Music teacher,Drama instructor,Dance teacher,Community arts worker
+AE Creative director,Advertising writer,Film producer,Interior designer,Fashion designer
+AC Layout artist,Proofreader,Print production technician,Photo editor,Web content editor
+SR Early childhood educator,Fitness instructor,Home support worker,Recreation leader,Massage therapist
+SI Social worker,Career counsellor,School teacher,Addictions counsellor,Community health educator
+SA Library program facilitator,Language tutor,Museum guide,Storytelling facilitator,Art therapist
+SE Employment coach,Volunteer coordinator,Community outreach worker,Customer service supervisor,Training coordinator
+SC Medical office assistant,Library assistant,Receptionist,Patient services clerk,School secretary
+ER Construction manager,Restaurant manager,Equipment salesperson,Parts store manager,Transport supervisor
+EI Project manager,Financial advisor,Technical sales representative,Business development officer,Operations manager
+EA Marketing manager,Event planner,Real estate agent,Public relations specialist,Advertising manager
+ES Retail salesperson,Recruiter,Hotel manager,Fundraiser,Small business advisor
+EC Store manager,Purchasing agent,Office manager,Insurance broker,Property manager
+CR Shipping clerk,Parts technician,Inventory clerk,Mail sorter,Production scheduler
+CI Bookkeeper,Payroll administrator,Accounting technician,Records analyst,Tax preparer
+CA Publishing assistant,Digital asset librarian,Document formatter,Production assistant,Website coordinator
+CS Administrative assistant,Hotel desk clerk,Bank teller,Admissions clerk,Appointment scheduler
+CE Dispatcher,Logistics coordinator,Procurement clerk,Sales coordinator,Executive assistant`.split('\n').flatMap(l=>l.slice(3).split(',').map(title=>({title,pair:[...l.slice(0,2)].map(c=>codes.indexOf(c))})))
+const questions=Array.from({length:80},(_,i)=>i<60?groups[i%6][Math.floor(i/6)]:groups[6][i-60])
+let answers=[],i=0
+const labels=['Definitely no','Probably no','Unsure','Probably yes','Definitely yes'],app=document.querySelector('#app')
+function show(s){if(window.speechSynthesis)speechSynthesis.cancel();app.innerHTML='<section>'+s+'</section><footer>Daystrum Learning · Career Explorer 1.0 · Pilot edition<br>On the website, GoatCounter counts visits, starts and finishes. Answers and results stay in this tab. Reloading clears them. Printed copies may contain personal choices.</footer>';app.focus({preventScroll:true});scrollTo(0,0)}
+function home(){show(`<small>CAREER EXPLORER &nbsp; / &nbsp; 01</small><h1>What would you enjoy doing at work?</h1><p>Imagine you have the training and support you need. Pick what interests you, even if you’ve never tried it.</p><aside><b>60 activities</b> to discover your interests<br><b>20 choices</b> about your workday<br><b>10 career ideas</b> to explore and print</aside><p>Allow about 15 minutes. No name or sign-in needed.</p><div class=row><button class=go onclick="ask(0)">Start exploring →</button><button onclick="browse()">Browse 150 careers</button></div><p><button onclick="printPaper()">Print paper assessment</button></p>${method()}`)}
+function method(){return '<details><summary>How the suggestions work</summary><p>These original questions use six RIASEC interest themes. Each theme totals ten ratings, from 10 to 50. Each career has two themes assigned by Daystrum. We count the first twice and the second once, then divide by three. We show one example per pair and list four more options with the same score. Ties follow list order. Preferences rated 4 or 5 form a separate checklist.</p><p>This pilot has not been validated. It explores interests only. It cannot measure ability or predict success. Use it for discussion, never for hiring or screening.</p></details>'}
+function ask(n){i=n;show(`<div class=row><small>${i<60?'INTERESTS':'WORKDAY'} · ${i+1} / 80</small><button onclick="readQ(this)">Listen</button></div><progress value="${answers.length}" max=80></progress><p>Would you enjoy this?</p><h2>${questions[i]}?</h2>${labels.map((x,j)=>`<button class="choice ${answers[i]==j+1?'on':''}" onclick="pick(${j+1})"><b>${j+1}</b>${x}</button>`).join('')}<div class=row><button onclick="i?ask(i-1):home()">← Back</button>${answers.length===80?'<button onclick="report()">Results</button>':''}<button onclick="resetAll()">Start over</button></div>`)}
+function readQ(el){let v=window.speechSynthesis?.getVoices().find(v=>v.localService&&v.lang.startsWith('en'));if(!v){el.textContent='No local English voice available';return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance('Would you enjoy this? '+questions[i]+'? '+labels.map((x,j)=>(j+1)+', '+x).join('. '));u.voice=v;speechSynthesis.speak(u)}
+window.speechSynthesis?.getVoices()
+let started=false,finished=false
+function pick(x){if(!started){started=true;dlEvent('explorer-start')}answers[i]=x;i===79?report():ask(i+1)}
+function resetAll(){if(confirm('Clear all answers and return to the start?')){answers=[];started=finished=false;home()}}
+function card(j){return `<article><h3>${j.title}</h3>${j.pair.map(k=>names[k]).join(' + ')}<div style='font-size:0.89em'>Also explore · ${jobs.filter(x=>x!==j&&String(x.pair)==String(j.pair)).map(x=>x.title).join(', ')}</div></article>`}
+function browse(){show(`<button onclick="answers.length===80?report():home()">← Return</button><h2>Explore all careers</h2><input type=search aria-label="Search careers" placeholder="Try mechanic" oninput="filterJobs(this.value)"><div id=list></div>`);filterJobs('')}
+function filterJobs(q){document.querySelector('#list').innerHTML=jobs.filter(j=>j.title.toLowerCase().includes(q.trim().toLowerCase())).map(card).join('')||'Try a shorter word.'}
+function report(){if(!finished){finished=true;dlEvent('explorer-finish')}
+let totals=names.map((_,k)=>answers.slice(0,60).reduce((s,x,n)=>s+(n%6===k?x:0),0)),order=names.map((_,k)=>k).sort((a,b)=>totals[b]-totals[a]),flat=totals[order[0]]===totals[order[5]]
+let score=j=>2*totals[j.pair[0]]+totals[j.pair[1]],sorted=[...jobs].sort((a,b)=>score(b)-score(a)),picks=[]
+for(let j of sorted)if(picks.length<10&&!picks.some(x=>String(x.pair)==String(j.pair)))picks.push(j)
+picks.sort((a,b)=>score(b)-score(a))
+let prefs=groups[6].filter((x,k)=>answers[60+k]>=4)
+show(`<small>DAYSTRUM LEARNING / MY RESULTS</small><h1>${flat?'An open starting point':order.filter(k=>totals[k]===totals[order[0]]).map(k=>names[k]).join(' + ')}</h1><p>${flat?'All six scores are equal. The jobs below are examples only.':"Your highest ratings point to activities like these."}</p>${flat?'':order.slice(0,2).map(k=>groups[k].filter((x,n)=>answers[6*n+k]>=4).slice(0,2)).flat().join(' · ')}
+${order.map(k=>`<div class=row><b>${names[k]}</b> ${totals[k]} / 50</div><progress max=50 value=${totals[k]}></progress>`).join('')}
+<aside><b>What I want in a workday</b><br>${prefs.join(' · ')||'Try comparing a typical day in two jobs.'}</aside>
+<p>These scores describe interests only. Jobs with similar scores can be equally worth exploring. Your workday choices are questions to check with employers.</p>${method()}
+<div class="row screen"><button class=go onclick="print()">Print or save PDF</button><button onclick="browse()">All careers</button><button onclick="ask(79)">Review</button><button onclick="resetAll()">Clear answers</button></div>
+<h2>Ten jobs to explore</h2>${picks.map(card).join('')}
+<h2>My next step</h2><p>Choose two jobs. Compare the duties, training and pay in recent job postings. Ask someone in each field what a typical workday looks like.</p><p>Take your questions to a career counsellor, employment centre or training provider.</p><aside>“I’m exploring ____________. What entry job could I try first? Can you help me check training costs and who to call next?”</aside><p>Person to call ___________________ By __________</p>`)}
+function paper(){app.innerHTML=Array.from({length:4},(_,k)=>`<div class=paper><small>DAYSTRUM LEARNING / CAREER EXPLORER • ${k+1} OF 5</small><h2>${k===3?'My workday':'My interests'} · Would I enjoy this?</h2>Imagine you have the training you need. Circle one answer per line.<p>1 Definitely no &nbsp; 2 Probably no &nbsp; 3 Unsure &nbsp; 4 Probably yes &nbsp; 5 Definitely yes</p>${questions.slice(k*20,k*20+20).map((x,n)=>`<div class=line>${20*k+n+1}. ${x}<span>1    2    3    4    5</span></div>`).join('')}</div>`).join('')+`<div class=paper><small>DAYSTRUM LEARNING / CAREER EXPLORER • 5 OF 5</small><h2>What caught my interest?</h2>Add the ten circled numbers for each row. Each total should be between 10 and 50. Circle your highest totals. Ties are fine.${names.map((x,k)=>`<div class=line><b>${x}</b> ${groups[k].map((_,n)=>6*n+k+1).join(', ')}<span>____ / 50</span></div>`).join('')}<h3>Try a few examples</h3>Builder • mechanic or gardener<br>Investigator • geologist or lab technologist<br>Creator • photographer or baker<br>Helper • tutor or employment coach<br>Leader • store manager or recruiter<br>Organizer • bookkeeper or shipping clerk<p>For the same ten suggestions as the online version, enter your 80 ratings in Career Explorer. This pilot explores interests only. It cannot measure ability or predict success.</p><h3>Plan one conversation</h3><p>On page 4, star two items you rated 4 or 5. Ask how often they happen in each job you’re considering.</p><p>Two jobs ____________________________________________________</p><p>What I want to ask ____________________________________________</p><p>Who I’ll contact ____________________________ Date ______________</p>Need a starting point? Ask a career counsellor or employment centre about entry-level jobs. Ask a training provider about courses and costs.</div>`}
+function printPaper(){paper();print();home()}
+home()
+</script></html>
