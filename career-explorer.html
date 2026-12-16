@@ -4,7 +4,7 @@
 @page{size:letter;margin:.65in}
 @media print{body,section,aside{background:white;color:black;font:12pt/1.38 Arial}main,section,aside{margin:0;padding:0;box-shadow:none}header,footer,button,details,input,.screen,progress{display:none}article{break-inside:avoid;padding:7px 0}h1{font-size:23pt}h2{break-after:avoid}.paper{break-before:page}.paper:first-child{break-before:auto}.line{border-bottom:1px solid #aaa;padding:7px 0;display:flex;justify-content:space-between}.line span{white-space:pre}small,b{color:black}}
 </style>
-<header>✦ &nbsp; DAYSTRUM LEARNING</header><main id="app" tabindex="-1"></main>
+<header><a href="index.html#practise" style="color:inherit">← Daystrum Learning</a></header><main id="app" tabindex="-1"></main>
 <script>
 function dlEvent(path){
  if(location.hostname!=='daystrumlearning.github.io')return;
@@ -87,4 +87,5 @@ ${order.map(k=>`<div class=row><b>${names[k]}</b> ${totals[k]} / 50</div><progre
 function paper(){app.innerHTML=Array.from({length:4},(_,k)=>`<div class=paper><small>DAYSTRUM LEARNING / CAREER EXPLORER • ${k+1} OF 5</small><h2>${k===3?'My workday':'My interests'} · Would I enjoy this?</h2>Imagine you have the training you need. Circle one answer per line.<p>1 Definitely no &nbsp; 2 Probably no &nbsp; 3 Unsure &nbsp; 4 Probably yes &nbsp; 5 Definitely yes</p>${questions.slice(k*20,k*20+20).map((x,n)=>`<div class=line>${20*k+n+1}. ${x}<span>1    2    3    4    5</span></div>`).join('')}</div>`).join('')+`<div class=paper><small>DAYSTRUM LEARNING / CAREER EXPLORER • 5 OF 5</small><h2>What caught my interest?</h2>Add the ten circled numbers for each row. Each total should be between 10 and 50. Circle your highest totals. Ties are fine.${names.map((x,k)=>`<div class=line><b>${x}</b> ${groups[k].map((_,n)=>6*n+k+1).join(', ')}<span>____ / 50</span></div>`).join('')}<h3>Try a few examples</h3>Builder • mechanic or gardener<br>Investigator • geologist or lab technologist<br>Creator • photographer or baker<br>Helper • tutor or employment coach<br>Leader • store manager or recruiter<br>Organizer • bookkeeper or shipping clerk<p>For the same ten suggestions as the online version, enter your 80 ratings in Career Explorer. This pilot explores interests only. It cannot measure ability or predict success.</p><h3>Plan one conversation</h3><p>On page 4, star two items you rated 4 or 5. Ask how often they happen in each job you’re considering.</p><p>Two jobs ____________________________________________________</p><p>What I want to ask ____________________________________________</p><p>Who I’ll contact ____________________________ Date ______________</p>Need a starting point? Ask a career counsellor or employment centre about entry-level jobs. Ask a training provider about courses and costs.</div>`}
 function printPaper(){paper();print();home()}
 home()
-</script></html>
+</script><div style="background:#173345;color:white;font:14px/1.5 Arial;padding:15px;text-align:center">© This material remains the property of its creator. Not for resale. Your answers belong to you.</div></html>
+

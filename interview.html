@@ -4,10 +4,10 @@
 @media(max-width:640px){nav{font-size:12px}nav small{font-size:11px}.grid,.hero{display:block}.hero svg{display:none}nav,main{padding:14px}.grid>div+div{margin-top:12px}button{font-size:16px}}
 @media print{body{background:white;font:11pt/1.35 sans-serif}nav,main,section,article{padding:0;margin:0;border:0}header{background:white;color:black}button,footer,.hide{display:none}h1{font-size:25pt}h2{font-size:17pt}article{break-inside:avoid;border-top:1px solid #999;margin-top:12px}.coach,.note{padding:0}summary{display:none}@page{margin:16mm}}
 </style>
-<header><nav><a style="color:white;text-decoration:none" href="index.html#practise" aria-label="Back to Daystrum practice tools"><span><b>◢</b> DAYSTRUM LEARNING</span></a><small>Beta test</small></nav></header><main tabindex="-1"></main>
+<header><nav><a style="color:white;text-decoration:none" href="index.html#practise" aria-label="Back to Daystrum practice tools"><span><img src="assets/Symbol-Reverse.svg" width="28" height="28" style="width:28px;height:28px;vertical-align:middle" alt=""> DAYSTRUM LEARNING</span></a><small>Beta test</small></nav></header><main tabindex="-1"></main>
 <script>
 const jobs={'Construction':'getting a work area ready with a crew','Retail':'helping a customer find an item','Hospitality':'handling several guest requests','Warehouse':'checking an order before it ships','Manufacturing':'spotting a quality issue','Office administration':'managing two urgent requests','Customer service':'helping an unhappy customer','General labour':'finishing a physical task with a team','Skilled trades':'checking a job against instructions','Other':'learning an unfamiliar task'};
-const $=s=>document.querySelector(s),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 let area,role,task,style,mode,historyList,question,session,notice,posting,run=0,example=false;
 function view(s){$('main').innerHTML=s;$('main').focus();scrollTo(0,0)}
 function home(){run++;session?.destroy?.();session=null;historyList=[];posting=question=role=task=notice='';example=false;
@@ -41,4 +41,5 @@ view(`<div class=tag>${example?'Sample · ':''}${esc(role)} · ${style}</div><h1
 <section><h2>Next practice</h2><p>Try this question again aloud.</p><strong>${esc(focus.question)}</strong><p>${esc(focus.tip)}</p><div class=row><button class=go onclick="print()">Print / Save PDF</button><button onclick="home()">New interview</button></div></section><p class=hint>Local tips use wording and length checks. Keep only suggestions that fit your experience. Printed copies include your answers.</p>
 ${h.map((x,j)=>`<article><span class=tag>${j+1} / 5 · ${x.source}</span><h3>${esc(x.question)}</h3><p class=answer>${esc(x.a||'Skipped')}</p><div class=coach>${esc(x.tip)}</div><b>${x.source==='Local guide'?'Answer starter':'Possible wording'}</b><p>${esc(x.rewrite)}</p></article>`).join('')}<button onclick="home()">Clear and restart</button>`)}
 home()
-</script></html>
+</script><div style="background:#173345;color:white;font:14px/1.5 Arial;padding:15px;text-align:center">© This material remains the property of its creator. Not for resale. Your answers belong to you.</div></html>
+

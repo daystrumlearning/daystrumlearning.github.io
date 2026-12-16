@@ -4,7 +4,7 @@
 @media(max-width:500px){main{padding:10px}label{font-size:11px}label:nth-child(3){font-size:10px}.choices{grid-template-columns:1fr 1fr 1.45fr 1fr 1fr}.choices{gap:3px}nav small{display:none}}
 @media print{body{background:white;font-size:11pt}nav,main,section{padding:0;margin:0;border:none}header{background:white;color:black}button,select,.hide,footer{display:none}h1{font-size:24pt}.bar{margin:4px 0}.track div{border:5px solid #345}.step{padding:7px 0}section+section{break-before:page}a{color:black}.note{padding:3px}main{max-width:none}@page{margin:0.7in}}
 </style>
-<header><nav><a style="color:white;text-decoration:none" href="index.html#practise" aria-label="Back to Daystrum practice tools"><span><b>◢</b> DAYSTRUM LEARNING</span></a><small>EMPLOYMENT READINESS</small></nav></header><main id="app" tabindex="-1"></main>
+<header><nav><a style="color:white;text-decoration:none" href="index.html#practise" aria-label="Back to Daystrum practice tools"><span><img src="assets/Symbol-Reverse.svg" width="28" height="28" style="width:28px;height:28px;vertical-align:middle" alt=""> DAYSTRUM LEARNING</span></a><small>EMPLOYMENT READINESS</small></nav></header><main id="app" tabindex="-1"></main>
 <script>
 const data=[
 ['Reliability','I can arrive on time and let my supervisor know early if I’ll be late.','Set a start time for tomorrow and work backwards to plan when to get up.','Try the routine for three mornings and adjust your alarm.','Starting a new job'],
@@ -39,4 +39,5 @@ ${[d[2],d[3],'Ask someone you trust to review your plan. Try one change based on
 <p>My first contact and date __________________________</p><p>Day 30 rating ____ / 5 &nbsp; What changed? ____________________</p>
 <div class=row><button class=primary onclick="window.print()">Print / Save PDF</button>${demo?'<button onclick="start()">Start my check</button>':'<button onclick="i=9;ask()">Edit ratings</button><button onclick="prior=prior||scores;scores=[];i=0;ask()">Compare a follow-up</button>'}<button onclick="scores=[];prior=null;home()">Reset</button></div></section><footer>For self-reflection only. No pass or fail. Print before closing. Follow-up comparisons work in this tab only.</footer>`)}
 home()
-</script></html>
+</script><div style="background:#173345;color:white;font:14px/1.5 Arial;padding:15px;text-align:center">© This material remains the property of its creator. Not for resale. Your answers belong to you.</div></html>
+
