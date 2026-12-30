@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#12172d"><title>WORKWORD RUSH | Daystrum Learning</title>
+<meta name="description" content="Think fast. Find the words. Build workplace skills.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="app" id="app">
+<header class="topbar">
+  <button class="brand" id="home" aria-label="Return to setup"><span class="brand-icon">W<span>↗</span></span><span>WORKWORD<span class="rush"> RUSH</span><small>DAYSTRUM LEARNING</small></span></button>
+  <div class="utilities"><button id="audio" class="icon-btn" aria-pressed="true" aria-label="Turn music off"><span id="audioIcon">♫</span><span class="utility-text">Sound on</span></button><button id="full" class="icon-btn" aria-label="Toggle full screen"><span>⛶</span><span class="utility-text">Full screen</span></button></div>
+</header>
+<main id="screen"></main>
+<footer><span>Think fast. Work smart.</span><a class="return-link" href="../../index.html#workplace-games">Return to Daystrum Learning</a><span>© Daystrum Learning · Not for resale</span></footer>
+</div>
+<audio id="music" src="soundtrack-v2.mp3" loop preload="auto"></audio>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="printSheet"></div>
+<script src="game.js"></script>
+</body></html>
